@@ -21,6 +21,7 @@ Searching uses country, denomination and year. Values are indications with a sou
 ## Magazine (Nederlands)
 
 - [Euroreveal Magazine](https://euroreveal.nl/blog/)
+- [Hoe herken je euromunten uit Monaco, Vaticaanstad en San Marino?](https://euroreveal.nl/blog/hoe-herken-je-euromunten-uit-monaco-vaticaanstad-en-san-marino/)
 - [Hoe zie je uit welk land een euromunt komt?](https://euroreveal.nl/blog/hoe-zie-je-uit-welk-land-een-euromunt-komt/)
 - [Wat is de Italiaanse 1 cent uit 2002 met de Mole waard?](https://euroreveal.nl/blog/wat-is-de-italiaanse-1-cent-uit-2002-met-de-mole-waard/)
 - [Is de Grace Kelly 2 euromunt van Monaco echt zoveel waard?](https://euroreveal.nl/blog/is-de-grace-kelly-2-euromunt-van-monaco-echt-zoveel-waard/)
@@ -29,6 +30,7 @@ Searching uses country, denomination and year. Values are indications with a sou
 ## Magazine (English)
 
 - [Euroreveal Magazine](https://euroreveal.nl/en/blog/)
+- [How do you recognise euro coins from Monaco, Vatican City and San Marino?](https://euroreveal.nl/en/blog/how-to-recognise-euro-coins-from-monaco-vatican-city-and-san-marino/)
 - [How can you tell which country a euro coin comes from?](https://euroreveal.nl/en/blog/how-can-you-tell-which-country-a-euro-coin-comes-from/)
 - [What is the Italian 2002 Mole one cent coin worth?](https://euroreveal.nl/en/blog/what-is-the-italian-2002-mole-one-cent-coin-worth/)
 - [Is Monaco’s Grace Kelly 2 euro coin really that valuable?](https://euroreveal.nl/en/blog/is-monacos-grace-kelly-2-euro-coin-really-that-valuable/)
